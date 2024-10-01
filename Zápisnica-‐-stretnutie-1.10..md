@@ -1,11 +1,12 @@
 Dátum stretnutia: 1.10.2024
+
 Účastníci: Adam	Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 
-* plánovaná agenda:
- - naplánovanie pravidelného stretnutia
- - rozdelenie roles 
- - dohodnutie priebehu stretnutia so zadavateľom
- - dohodnutie postupu konverzácie s cvičiacim
+Plánovaná agenda:
+- naplánovanie pravidelného stretnutia
+- rozdelenie roles 
+- dohodnutie priebehu stretnutia so zadavateľom
+- dohodnutie postupu konverzácie s cvičiacim
 
 ### Naplánovanie pravidelného stretnutia
 - každý utorok po kvíze
