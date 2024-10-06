@@ -8,7 +8,7 @@
 - agreeing the conversation procedure with the teacher
 
 ### Scheduling a regular meeting
-- každý utorok po kvíze
+- every Tuesday after the quiz
 
 ### Distribution of team roles
 - documentation: Lucia Benovicsová
