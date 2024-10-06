@@ -1,33 +1,32 @@
-Dátum stretnutia: 1.10.2024
+**Date of meeting**: 1.10.2024
+**Participants**: Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 
-Účastníci: Adam	Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
+## Planned agenda:
+- scheduling a regular meeting
+- distribution of team roles 
+- agreeing on the course of the meeting with the client
+- agreeing the conversation procedure with the teacher
 
-Plánovaná agenda:
-- naplánovanie pravidelného stretnutia
-- rozdelenie roles 
-- dohodnutie priebehu stretnutia so zadavateľom
-- dohodnutie postupu konverzácie s cvičiacim
-
-### Naplánovanie pravidelného stretnutia
+### Scheduling a regular meeting
 - každý utorok po kvíze
 
-### Rozdelenie rolí
-- dokumentácia: Lucia Benovicsová
-- implementácia: Lukáš Mihál
-- manažment práce: Adam	Forgáč
-- manažment komunikácie: Michal Vančo
+### Distribution of team roles
+- documentation: Lucia Benovicsová
+- implementation: Lukáš Mihál
+- work management: Adam	Forgáč
+- communication management: Michal Vančo
 
-### Dohodnutie priebehu stretnutia so zadavateľom
-- oboznámenie sa s požiadavkov
-- oboznámenie sa so súčasnou situáciou a funkcionalitou
-- web / na mieste rezervácia
-- čítačka (čo existuje a čo bude treba)
-- ako kontrolovať použitie tlačiarne
-- dohodnutie zaslania katalógu požiadaviek na kontrolu
+### Agreeing on the course of the meeting with the client
+- understanding the requirements
+- familiarization with the current situation and functionality
+- should we implement website / on-site reservation
+- card reader (what exists and what will be needed)
+- how to control printer usage
+- planning of the Requirements Specification
 
-### Dohodnutie postupu konverzácie s cvičiacim
-- na čase sa dohodneme po stretnutí so zadávateľom
-- dohodli sme sa, že akceptujeme konverzáciu v ANJ
-- dokumentáciu budeme písať v ANJ
-- zápisnice budú po SK a neskôr preložené do ANJ
+### Agreeing the conversation procedure with the teacher
+- we will agree on the time after the meeting with the client
+- we decided to conversate in English
+- we will write the documentation in English
+- minutes will be in Slovak and later translated into English
 
