@@ -22,7 +22,7 @@
 ### Division of work on the catalog of requirements
 
  -| Adam Forgáč
-* 1. Introduction
+* 1.. Introduction
 * 1.1 Purpose of requirements document
 * 1.2 Scope of the product
 
@@ -32,7 +32,7 @@
 * 1.5 Overview of the remainder of the document
 
  -| Michal Vančo
-* 2. General description
+* 2.. General description
 * 2.1 Product perspective
 * 2.2 Product functions
 
@@ -42,8 +42,8 @@
 * 2.5 Assumptions and dependencies
 
  -| Lukáš Mihál
-* 3. Specific requirements: Covering functional, non-functional and interface requirements
-* 4. Appendices
+* 3.. Specific requirements: Covering functional, non-functional and interface requirements
+* 4.. Appendices
 * Index
 
 ### Solving the problem of communication with the client
