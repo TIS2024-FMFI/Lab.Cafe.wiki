@@ -9,6 +9,7 @@
 - Description of how the door opens
 - Used programming languages
 - Plan for the future (requirements)
+- Side info
 
 ### Tour of the premises
 - objekt sa skladá z dvoch častí - dieľňa a kaviareň
@@ -45,5 +46,7 @@
 - proces otvárania dverí je potrebné extrémne optimalizovať a znížiť dobu kontroly
 - v kaviarni by to chcelo vytvoriť automatickú kontrolu karty pre zľavu napr. modulom na prikladanie
 
-
-
+### Side info
+- bude nám zaslaný GitHub repozitár so súčasným stavom systému aj hardvéru
+- na komunikáciu môžeme využívať interný chat "Slab"
+- zatiaľ sa nebude riešiť rozhranie na rezerváciu času strojov
