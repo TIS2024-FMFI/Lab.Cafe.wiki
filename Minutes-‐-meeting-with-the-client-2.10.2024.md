@@ -1,4 +1,5 @@
 **Date of meeting**: 2.10.2024
+
 **Participants**: Vladimir Vaculík, Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 
 ## Planned agenda:
