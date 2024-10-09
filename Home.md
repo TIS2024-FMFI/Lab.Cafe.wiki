@@ -14,3 +14,5 @@ The meeting overview is divided into three categories according to the type of m
 
 
 ## Meetings with the client
+
+* [meeting 2.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-meeting-with-the-client-2.10.2024)
