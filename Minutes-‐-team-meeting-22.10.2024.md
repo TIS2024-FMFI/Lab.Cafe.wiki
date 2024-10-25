@@ -3,26 +3,33 @@
 **Participants**: Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 
 # Agenda
-- štúdium poskytnutého kódu 
-- prehľad aktuálnych riešení systému
-- vyriešiť spôsob písania Software Design Description
-- dohodnutie postupu oznámenia návrhu implementácií
 
-# Štúdium poskytnutého kódu 
-Začali sme študovať poskytnutý kód implementácií Lab.cafe z poskytnutého GitHubu.
+- study of the provided code
+- overview of current system solutions
+- resolve the approach for writing the Software Design Description
+- agree on the process for presenting the implementation proposals
 
-# Prehľad aktuálnych riešení systému
-Na základe prejdeného kódu budeme hľadať konkrétne riešenia implementácie podľa dokumentu požiadaviek.
-Naše riešenia musíme rozdeliť do 3 kategórií podľa (kat. z kat. pož.).
-Pre každý systém musíme nájsť samostatné riešenie. 
 
-# Vyriešiť spôsob písania Software Design Description
-Na pravidelných stretnutiach budeme spisovať postupne časti návrhu podľa nami dohodnutej implementácie riešenia.
+# Study of the provided code
 
-# Dohodnutie postupu oznámenia návrhu implementácií
-Po dohodnutí možných implementácií sa stretneme s klientom a odprezentujeme mu naše riešenia. Po dôkladnom prerokovaní sa zhodneme na jednotnom postupe, ktorým sa vydáme. Po tomto úkone môžeme písať konkrétne popisy riešenia v Software Design Description.
+We have started studying the provided code for Lab.cafe implementations from the GitHub repository.
 
-# plánovaná agenda
-- navrhnutie konkrétnych riešení požiadaviek 
-- začatie písania Software Design Description
-- dohodneme stretnutie s klientom ohľadom dohodnutia riešení
+# Overview of current system solutions
+
+Based on the reviewed code, we will look for specific implementation solutions according to the requirements document. Our solutions need to be divided into 3 categories (cat. from req. cat.). For each system, we must find a separate solution.
+
+# Resolve the approach for writing the Software Design Description
+
+In regular meetings, we will gradually write sections of the design according to our agreed implementation approach.
+
+# Agree on the process for presenting the implementation proposals
+
+After agreeing on the possible implementations, we will meet with the client to present our solutions. Following thorough discussion, we will align on a unified approach to follow. After this step, we can begin writing the specific solution descriptions in the Software Design Description.
+
+# Planned agenda
+
+- propose specific solutions for the requirements
+- begin writing the Software Design Description
+- arrange a meeting with the client to agree on solutions
+
+
