@@ -7,6 +7,7 @@ The meeting overview is divided into three categories according to the type of m
 
 
 ## Team meetings
+* [meeting 29.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-29.10.2024)
 * [meeting 22.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-22.10.2024)
 * [meeting 15.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-15.10.2024)
 * [meeting 8.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-8.10.2024)
