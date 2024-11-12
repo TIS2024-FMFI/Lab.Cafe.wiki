@@ -19,7 +19,7 @@ upon the first card attachment, the module remembers the member, and after the c
 terminal remembers used cards, when new card is attached it ask central server and verify it, similar to doorlock, after expiration, saved data can be deleted.
 
 ## 3D printers
-
+main server sa postupne pýta každej tlačiarne v akom stave je, tá musí odpovedať. Pre každú potom ukladá a zobrazuje potrebné údaje v iframe.
 
 
 Planned agenda
