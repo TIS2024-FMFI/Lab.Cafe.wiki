@@ -8,17 +8,18 @@
 - continue in writing the software design document
 - new issues
 
+# Suggest solutions for 3d printers
+
 # Meeting with the client to approve implementation process
 
 ## Door Lock
+upon the first card attachment, the module remembers the member, and after the card expires, it will remove them.
 
 ## POS Terminál
+terminal remembers used cards, when new card is attached it ask central server and verify it, similar to doorlock, after expiration, saved data can be deleted.
 
 ## 3D printers
 
-
-
-# Suggest solutions for 3d printers
 
 
 Planned agenda
