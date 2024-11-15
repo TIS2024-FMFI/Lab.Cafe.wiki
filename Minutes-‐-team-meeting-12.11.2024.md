@@ -23,6 +23,6 @@ terminal remembers used cards, when new card is attached it ask central server a
 the main server gradually asks each printer what its state is, it must answer. It then stores and displays the necessary data in the form for each.
 
 
-Planned agenda
+# Planned agenda
 - Start drawing UML diagrams
 - finalize software design document
