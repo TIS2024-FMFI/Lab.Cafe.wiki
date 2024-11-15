@@ -1,4 +1,4 @@
-Date of meeting: 05.11.2024
+Date of meeting: 12.11.2024
 
 Participants: Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo, Vladimír Vaculík (online)
 
