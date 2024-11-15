@@ -9,6 +9,7 @@
 - new issues
 
 # Suggest solutions for 3d printers
+We found that we need to answer additional questions. We have sent these questions to the client and are awaiting a response.
 
 # Meeting with the client to approve implementation process
 
@@ -19,7 +20,7 @@ upon the first card attachment, the module remembers the member, and after the c
 terminal remembers used cards, when new card is attached it ask central server and verify it, similar to doorlock, after expiration, saved data can be deleted.
 
 ## 3D printers
-main server sa postupne pýta každej tlačiarne v akom stave je, tá musí odpovedať. Pre každú potom ukladá a zobrazuje potrebné údaje vo formulári.
+the main server gradually asks each printer what its state is, it must answer. It then stores and displays the necessary data in the form for each.
 
 
 Planned agenda
