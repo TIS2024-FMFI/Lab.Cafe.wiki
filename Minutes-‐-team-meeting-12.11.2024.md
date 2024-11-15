@@ -23,4 +23,5 @@ main server sa postupne pýta každej tlačiarne v akom stave je, tá musí odpo
 
 
 Planned agenda
--
+- Start drawing UML diagrams
+- finalize software design document
