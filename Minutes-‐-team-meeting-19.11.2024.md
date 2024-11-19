@@ -21,5 +21,5 @@ Katalóg požiadaviek slúži ako bounding contract medzi našim tímom a zadáv
 - pokračovali sme v písaní potrebného dokumentu.
 
 # Planned agenda
-- Start drawing UML diagrams
+- Drawing UML diagrams
 - finalize software design document
