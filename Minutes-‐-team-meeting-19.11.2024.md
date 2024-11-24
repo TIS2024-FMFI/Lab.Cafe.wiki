@@ -3,23 +3,23 @@
 **Participants**: Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 
 # Agenda
-- zakomponovanie nejasností do katalógu požiadaviek
-- kreslenie diagramov
+- Incorporation of ambiguities into the requirements catalogue
+- drawing diagrams
 - continue in writing the software design document
 - new issues
 
-# Zakomponovanie nejasností do katalógu požiadaviek
-Rozhodli sme sa upraviť katalóg požiadaviek podľa požiadaviek cvičiaceho. Konkrétne pridať zmienku:
-Katalóg požiadaviek slúži ako bounding contract medzi našim tímom a zadávateľom projektu.
+# Incorporating ambiguities into the requirements catalogue
+We decided to modify the requirements catalogue according to the requirements of the practitioner. Specifically, to add the mention:
+The requirements catalogue serves as a bounding contract between our team and the project client.
 
-# Kreslenie diagramov
-- Začali sme kreslenie diagramov. 
-- Vytvorili sme branch, kde uložíme nakreslené UML diagramy. 
-- Následne tieto diagramy pridáme do software design document.
+# Drawing diagrams
+- We have started drawing diagrams. 
+- We created a branch where we store the drawn UML diagrams. 
+- We then add these diagrams to the software design document.
 
 # continue in writing the software design document
-- pokračovali sme v písaní potrebného dokumentu.
+- We continued writing the necessary document.
 
 # Planned agenda
-- Drawing UML diagrams
+- Drawing UML diagrams (class and component)
 - finalize software design document
