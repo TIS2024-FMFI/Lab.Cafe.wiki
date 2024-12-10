@@ -14,4 +14,11 @@ Participants: Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 - all missing parts implemented
 
 # create use case scenarios
-- work divided betweeen members
+- should be devided according to requirements into 3 parts: café (3), door access (3), workshop (6)
+- work divided betweeen members:
+Michal - door access
+Adam - (žiadna tlačiareň, normálne zobrazí tlačiarne a osvojí si jednu v poriadku dobehla tlač, chce si osvojiť s neplatnou kartou)
+Lukáš - (tlačiareň tlačí, pauzne tlačiareň a následne pokračuje, pauzne tlačiareň a zruší tlač)
+Lucia - café
+
+
