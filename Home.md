@@ -1,8 +1,7 @@
 # Lab.Cafe meeting records
 
-The meeting overview is divided into three categories according to the type of meeting. Namely, they are:
+The meeting overview is divided into two categories according to the type of meeting. Namely, they are:
 * [Team meetings](#team-meetings)
-* [Meetings with the teacher](#meetings-with-the-teacher)
 * [Meetings with the client](#meetings-with-the-client)
 
 
@@ -19,8 +18,6 @@ The meeting overview is divided into three categories according to the type of m
 * [meeting 15.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-15.10.2024)
 * [meeting 8.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-8.10.2024)
 * [meeting 1.10.2024](https://github.com/TIS2024-FMFI/Lab.Cafe/wiki/Minutes-%E2%80%90-team-meeting-1.10.2024)
-
-## Meetings with the teacher
 
 
 ## Meetings with the client
