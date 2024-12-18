@@ -1,2 +1,3 @@
-Date: 11.12.2024
+Date of meeting: 11.12.2024
+Attendees
 
