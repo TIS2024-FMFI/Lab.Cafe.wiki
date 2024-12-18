@@ -22,6 +22,6 @@
 
 - next steps
 
-        * testing and optimization of system performance
+    - testing and optimization of system performance
 
-        * prepare for next meeting to review progress and finalize additional features
+    - prepare for next meeting to review progress and finalize additional features
