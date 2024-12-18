@@ -8,13 +8,13 @@
 
 - developed core functionalities for the DoorLock:
 
-        * RFID card reading using RDM6300
+        - RFID card reading using RDM6300
 
-        * LED animations (FastLED) for status indications (access granted, denied, no Wi-Fi)
+        - LED animations (FastLED) for status indications (access granted, denied, no Wi-Fi)
 
-        * Cache management for storing user access locally (SPIFFS)
+        - Cache management for storing user access locally (SPIFFS)
 
-        * Integrated backend API for validating access
+        - Integrated backend API for validating access
 
 - uploaded DoorLock code to GitHub repository.
 
