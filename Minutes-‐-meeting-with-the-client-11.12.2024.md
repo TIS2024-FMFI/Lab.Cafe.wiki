@@ -2,7 +2,7 @@
 
 **Participants:** Vladimir Vaculík, Adam Forgáč, Lukáš Mihál, Lucia Benovicsová, Michal Vančo
 
-##Agenda:
+## Agenda:
 1. Introduction to the Environment
 - familiarization with the client's development environment and infrastructure
 - review of system architecture
